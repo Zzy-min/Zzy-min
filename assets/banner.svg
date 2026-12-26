@@ -1,60 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">张子阳 · AI 应用与全栈开发者</title>
-  <desc id="desc">把产品想法做成能运行、能验证的项目。I turn ideas into running, testable projects.</desc>
-  <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#f9f9f4"/>
-      <stop offset="55%" stop-color="#f4f5ee"/>
-      <stop offset="100%" stop-color="#ecefe3"/>
-    </linearGradient>
-    <radialGradient id="leafGlow" cx="82%" cy="8%" r="48%">
-      <stop offset="0%" stop-color="#446952" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#446952" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="goldGlow" cx="12%" cy="90%" r="42%">
-      <stop offset="0%" stop-color="#b28a55" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#b28a55" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="0.8" fill="#2f6047" fill-opacity="0.08"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="张子阳 · 把想法做成能运行、能验证的项目">
+  <title>张子阳 · 把想法做成能运行、能验证的项目</title>
+  <!-- Archival Warm Paper Canvas -->
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="10" fill="#f7f4ee" stroke="#e2ddd3" stroke-width="1.5"/>
 
-  <rect width="1280" height="360" fill="url(#paper)"/>
-  <rect width="1280" height="360" fill="url(#leafGlow)"/>
-  <rect width="1280" height="360" fill="url(#goldGlow)"/>
-  <rect width="1280" height="360" fill="url(#dots)"/>
-  <rect x="24" y="24" width="1232" height="312" fill="none" stroke="#d6dbd2" stroke-width="1"/>
-  <rect x="18" y="18" width="8" height="324" fill="#2f6047"/>
-  <rect x="26" y="18" width="3" height="324" fill="#b28a55"/>
-
-  <text x="1188" y="88" text-anchor="end" font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="96" fill="#2f6047" fill-opacity="0.07">轻</text>
-
-  <text x="72" y="76" font-family="Cascadia Code,'JetBrains Mono',Consolas,monospace" font-size="13" letter-spacing="3.8" fill="#2f6047" font-weight="600">QLING.IT.COM · GITHUB.COM/ZZY-MIN</text>
-  <text x="72" y="162" font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC','STSong','SimSun',serif" font-size="74" font-weight="bold" fill="#20241f">张子阳</text>
-  <text x="316" y="156" font-family="Georgia,'Times New Roman',serif" font-size="22" fill="#676e66" letter-spacing="0.8">Ziyang Zhang</text>
-  <text x="72" y="210" font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="25" font-weight="600" fill="#2f6047">AI 应用与全栈开发者 · 开源项目维护者</text>
-  <text x="72" y="248" font-family="Georgia,'Times New Roman',serif" font-size="19" font-style="italic" fill="#5c635b">把产品想法做成能运行、能验证的项目 — I turn ideas into running, testable projects.</text>
-
-  <g font-family="'PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="14" font-weight="500">
-    <rect x="72" y="278" width="126" height="34" rx="17" fill="#e6eee7" stroke="#2f6047" stroke-opacity="0.35"/>
-    <text x="135" y="300" text-anchor="middle" fill="#214a35">📔 Voling 日记</text>
-
-    <rect x="210" y="278" width="138" height="34" rx="17" fill="#e6eee7" stroke="#2f6047" stroke-opacity="0.35"/>
-    <text x="279" y="300" text-anchor="middle" fill="#214a35">⚡ 轻灵 Qling CLI</text>
-
-    <rect x="360" y="278" width="218" height="34" rx="17" fill="#f3ede1" stroke="#b28a55" stroke-opacity="0.55"/>
-    <text x="469" y="300" text-anchor="middle" fill="#7a5828">🔀 codex-router · Maintainer</text>
-
-    <rect x="590" y="278" width="182" height="34" rx="17" fill="#e6eee7" stroke="#2f6047" stroke-opacity="0.35"/>
-    <text x="681" y="300" text-anchor="middle" fill="#214a35">♟️ 轻·棋局 XiangqiArena</text>
+  <!-- Subtle architectural plate linework on right -->
+  <g fill="none" stroke-linecap="square">
+    <rect x="866" y="42" width="268" height="176" rx="4" stroke="#e2ddd3" stroke-width="1.2"/>
+    <rect x="896" y="66" width="208" height="128" rx="2" stroke="#c8c1b4" stroke-width="1"/>
+    <line x1="866" y1="130" x2="1134" y2="130" stroke="#e2ddd3" stroke-width="1" stroke-dasharray="4 6"/>
+    <line x1="1000" y1="42" x2="1000" y2="218" stroke="#e2ddd3" stroke-width="1" stroke-dasharray="4 6"/>
+    <rect x="954" y="102" width="92" height="56" rx="2" fill="#efeae0" stroke="#2d5a47" stroke-width="1.2"/>
+    <circle cx="954" cy="102" r="3" fill="#2d5a47"/>
+    <circle cx="1046" cy="158" r="3.5" fill="#a64b2a"/>
+    <text x="1000" y="134" text-anchor="middle" fill="#2d5a47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">FIG. 01</text>
+    <text x="1126" y="209" text-anchor="end" fill="#868077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">LOCAL-FIRST</text>
   </g>
 
-  <g transform="translate(1048, 82)">
-    <circle cx="70" cy="70" r="68" fill="none" stroke="#b28a55" stroke-width="1.4"/>
-    <circle cx="70" cy="70" r="58" fill="#fbfbf6" stroke="#2f6047" stroke-width="1.2"/>
-    <text x="70" y="65" text-anchor="middle" font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC',serif" font-size="28" font-weight="bold" fill="#2f6047">轻灵</text>
-    <text x="70" y="89" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="11.5" letter-spacing="1.6" fill="#b28a55">MAKE IT RUN</text>
-    <text x="70" y="168" text-anchor="middle" font-family="Cascadia Code,'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#676e66">LOCAL-FIRST · TESTABLE</text>
+  <!-- Top-left seal monogram & catalog identifier -->
+  <g>
+    <rect x="56" y="34" width="34" height="34" rx="5" fill="#fcfbf8" stroke="#c8c1b4" stroke-width="1.2"/>
+    <text x="73" y="57" text-anchor="middle" fill="#1b1917" font-family="Georgia, 'Songti SC', 'Source Han Serif SC', serif" font-size="18" font-weight="700">Z</text>
+    <circle cx="83.5" cy="61.5" r="2.6" fill="#a64b2a"/>
+    <text x="104" y="55" fill="#868077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">ZHANG ZIYANG · QL.2026 · ZHENGZHOU</text>
   </g>
+
+  <!-- Top-right quiet availability indicator -->
+  <g>
+    <circle cx="868" cy="24" r="0" fill="none"/>
+    <circle cx="892" cy="24" r="0" fill="none"/>
+    <circle cx="916" cy="24" r="0" fill="none"/>
+    <circle cx="899" cy="51" r="0" fill="none"/>
+  </g>
+  <g>
+    <circle cx="545" cy="51" r="3" fill="#a64b2a"/>
+    <text x="556" y="55" fill="#5c5750" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6">AI AGENT &amp; FULL-STACK INTERN</text>
+  </g>
+
+  <!-- Display serif headline -->
+  <text x="56" y="128" fill="#1b1917" font-family="'Source Han Serif SC', 'Noto Serif CJK SC', 'Songti SC', 'STSong', Georgia, serif" font-size="40" font-weight="700" letter-spacing="-0.5">把想法做成能运行、能验证的项目</text>
+
+  <!-- Concise identity subtitle -->
+  <text x="56" y="168" fill="#5c5750" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16">郑州轻工业大学 · 软件工程（大二） · 第 17 届蓝桥杯 Java 省赛二等奖</text>
+
+  <!-- Bottom rule & engineering signature -->
+  <line x1="56" y1="194" x2="812" y2="194" stroke="#e2ddd3" stroke-width="1"/>
+  <text x="56" y="220" fill="#2d5a47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.8">Local-First AI Agent  ·  Multi-Model Router  ·  Full-Stack Delivery</text>
 </svg>
